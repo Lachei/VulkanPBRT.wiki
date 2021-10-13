@@ -1,1 +1,1 @@
-On this page we collect all resources that might be useful for developers.
+On this page you can find external resources that might be useful for developers.
