@@ -1,14 +1,14 @@
 Welcome to the VulkanPBRT wiki!
 
-# Architecture
+### Architecture
 - TODO: some high level diagram + explanation
 
 
-# Requirements
+### Requirements
 - [ ] add a requirement here
 
 
-# Use cases
+### Use cases
 - [ ] add a use case here
 
 
