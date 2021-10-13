@@ -11,6 +11,7 @@ On this page you can find external resources that might be useful for developers
 ### Sampling
 * [Optimally combining sampling techniques for Monte Carlo rendering](https://dl.acm.org/doi/10.1145/218380.218498)
 * [Dynamic Many-Light Sampling for Real-Time Ray Tracing](https://research.nvidia.com/publication/2019-07_Dynamic-Many-Light-Sampling)
+* [Learning Light Transport the Reinforced Way](https://arxiv.org/abs/1701.07403)
 
 ### Denoising
 * [Spatiotemporal Variance-Guided Filtering: Real-Time Reconstruction for Path-Traced Global Illumination ](https://research.nvidia.com/publication/2017-07_Spatiotemporal-Variance-Guided-Filtering%3A)
