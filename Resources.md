@@ -1,0 +1,1 @@
+On this page we collect all resources that might be useful for developers.
