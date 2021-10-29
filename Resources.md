@@ -5,6 +5,7 @@ On this page you can find some resources that might be useful for developers.
 * [API without Secrets: Introduction to Vulkan](https://software.intel.com/content/www/us/en/develop/articles/api-without-secrets-introduction-to-vulkan-preface.html)
 * [Vulkan in 30 minutes](https://renderdoc.org/vulkan-in-30-minutes.html)
 * [Vulkan Guide](https://vkguide.dev)
+* [Vulkan Fast Paths](https://gpuopen.com/wp-content/uploads/2016/03/VulkanFastPaths.pdf)
 
 ### General Ray Tracing
 * [Real-Time Ray Tracing](https://www.realtimerendering.com/Real-Time_Rendering_4th-Real-Time_Ray_Tracing.pdf)
