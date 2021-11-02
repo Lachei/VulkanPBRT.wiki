@@ -15,6 +15,9 @@ On this page you can find some resources that might be useful for developers.
 * [Dynamic Many-Light Sampling for Real-Time Ray Tracing](https://research.nvidia.com/publication/2019-07_Dynamic-Many-Light-Sampling)
 * [Learning Light Transport the Reinforced Way](https://arxiv.org/abs/1701.07403)
 * [Neural Importance Sampling](https://arxiv.org/abs/1808.03856)
+* [Distributing Monte Carlo Errors as a Blue Noise in Screen Space
+by Permuting Pixel Seeds Between Frames](https://hal.archives-ouvertes.fr/hal-02158423/file/blueNoiseTemporal2019_slides.pdf)
+* [BRDF Importance Sampling for Polygonal Lights](https://momentsingraphics.de/Media/Siggraph2021/peters2021-brdf_importance_sampling_for_polygonal_lights-paper.pdf)
 
 ### Denoising
 * [Spatiotemporal Variance-Guided Filtering: Real-Time Reconstruction for Path-Traced Global Illumination ](https://research.nvidia.com/publication/2017-07_Spatiotemporal-Variance-Guided-Filtering%3A)
