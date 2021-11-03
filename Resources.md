@@ -7,8 +7,10 @@ On this page you can find some resources that might be useful for developers.
 * [Vulkan Guide](https://vkguide.dev)
 * [Vulkan Fast Paths](https://gpuopen.com/wp-content/uploads/2016/03/VulkanFastPaths.pdf)
 
-### General Ray Tracing
+### Real-Time Ray Tracing
 * [Real-Time Ray Tracing](https://www.realtimerendering.com/Real-Time_Rendering_4th-Real-Time_Ray_Tracing.pdf)
+* [Leveraging Real-Time Ray Tracing to build a Hybrid Game Engine](https://advances.realtimerendering.com/s2019/Benyoub-DXR%20Ray%20tracing-%20SIGGRAPH2019-final.pdf)
+* [Trace All The Rays! - State-of-the-Art and Challenges in Game Ray Tracing](https://media.contentapi.ea.com/content/dam/ea/seed/presentations/seed-i3d21-trace-all-the-rays.pdf)
 
 ### Sampling
 * [Optimally combining sampling techniques for Monte Carlo rendering](https://dl.acm.org/doi/10.1145/218380.218498)
