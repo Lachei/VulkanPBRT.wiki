@@ -1,0 +1,18 @@
+- Multi spp renderings for image exportation (live view mode stays the same with 1 spp except when not moving)
+- Refractive materials implementation
+- GBuffer creation via rasterization pipeline
+- Documentation
+- Runtime test of accumulation pipeline vs ptRaygen accumulation -> might lead to a removal of accumulation in ptRaygen
+- Creation of the base class for a ptPipeline (pipeline should be interchangable and thus a base type has to be created. Base type is only interface with methods for command buffer recording, image layout transition.)
+- Separation of some code blocks in the VulkanPBRT.cpp file for better readability (eg. create a util folder with a file containing creation of a no-clear-renderpass, extraction of denoising pipelines cases to a separate file.)
+- Single pass denoising for variance estimation
+- (assimp import and scenegraph rework for a data-scenegraph which parses ALL assimp data and allows for easier data access as well as more complex renderings such as instanced rendering, nothing mentioned when it will come)
+- Camera movement import (This might be a bit tricky, as a lot of the camera movements are in the assimp and not yet parsed. Also there is not yet a mention when this might be done)
+- Wavefront path tracer implementation (different pathtracing pipeline, later with additional support for raybundling).
+- Inclusion of optix and mustafas denoiser(care for licensing!!! Maybe extra branch with non open source licence)
+-Animated mesh implementation
+- Fully virtual textures support (all texture samplers in single array, indices in material information of the objects).
+- Invertible rendering pipeline
+- Make usage of different random number generators available via defines
+- Python bindings
+- Maybe change json import to a vsgXchange module
