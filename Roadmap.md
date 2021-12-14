@@ -11,6 +11,7 @@
 - Wavefront path tracer implementation (different pathtracing pipeline, later with additional support for raybundling).
 - Inclusion of optix and mustafas denoiser(care for licensing!!! Maybe extra branch with non open source licence)
 - Visual pipeline graph implementation(interface upate for pipelines, automatic interface check/input output matching)
+- generalisation for image epxort to openEXR
 - Animated mesh implementation
 - Fully virtual textures support (all texture samplers in single array, indices in material information of the objects).
 - Invertible rendering pipeline
