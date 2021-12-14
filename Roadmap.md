@@ -10,7 +10,8 @@
 - Camera movement import (This might be a bit tricky, as a lot of the camera movements are in the assimp and not yet parsed. Also there is not yet a mention when this might be done)
 - Wavefront path tracer implementation (different pathtracing pipeline, later with additional support for raybundling).
 - Inclusion of optix and mustafas denoiser(care for licensing!!! Maybe extra branch with non open source licence)
--Animated mesh implementation
+- Visual pipeline graph implementation(interface upate for pipelines, automatic interface check/input output matching)
+- Animated mesh implementation
 - Fully virtual textures support (all texture samplers in single array, indices in material information of the objects).
 - Invertible rendering pipeline
 - Make usage of different random number generators available via defines
