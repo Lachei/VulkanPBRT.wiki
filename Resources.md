@@ -11,6 +11,7 @@ On this page you can find some resources that might be useful for developers.
 * [FrameGraph: Extensible Rendering Architecture in Frostbite](https://www.gdcvault.com/play/1024612/FrameGraph-Extensible-Rendering-Architecture-in)
 * [Unreal Engine RDG 101: A Crash Course](https://epicgames.ent.box.com/s/ul1h44ozs0t2850ug0hrohlzm53kxwrz)
 * [Halcyon Architecture - EA SEED](https://media.contentapi.ea.com/content/dam/ea/seed/presentations/wihlidal-halcyonarchitecture.pdf)
+* [Moving to DirectX 12: Lessons Learned](https://www.gdcvault.com/play/1024656/Advanced-Graphics-Tech-Moving-to)
 
 ### Real-Time Ray Tracing
 * [Real-Time Ray Tracing](https://www.realtimerendering.com/Real-Time_Rendering_4th-Real-Time_Ray_Tracing.pdf)
