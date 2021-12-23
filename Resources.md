@@ -7,6 +7,10 @@ On this page you can find some resources that might be useful for developers.
 * [Vulkan Guide](https://vkguide.dev)
 * [Vulkan Fast Paths](https://gpuopen.com/wp-content/uploads/2016/03/VulkanFastPaths.pdf)
 
+### Render Graph Architecture
+* [FrameGraph: Extensible Rendering Architecture in Frostbite](https://www.gdcvault.com/play/1024612/FrameGraph-Extensible-Rendering-Architecture-in)
+* [Unreal Engine RDG 101: A Crash Course](https://epicgames.ent.box.com/s/ul1h44ozs0t2850ug0hrohlzm53kxwrz)
+
 ### Real-Time Ray Tracing
 * [Real-Time Ray Tracing](https://www.realtimerendering.com/Real-Time_Rendering_4th-Real-Time_Ray_Tracing.pdf)
 * [Leveraging Real-Time Ray Tracing to build a Hybrid Game Engine](https://advances.realtimerendering.com/s2019/Benyoub-DXR%20Ray%20tracing-%20SIGGRAPH2019-final.pdf)
