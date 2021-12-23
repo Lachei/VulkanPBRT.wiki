@@ -10,3 +10,4 @@ In the following options "format" means that the filename should be a c-style fo
 * `--exportNormal`: Filename format of exported normal EXR images
 * `--exportAlbedo`: Filename format of exported albedo EXR images
 * `--exportMaterial`: Filename format of exported material EXR images.
+* `--exportIllumination`: Filename format of exported final render EXR images.
