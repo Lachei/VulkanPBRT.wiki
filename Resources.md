@@ -31,3 +31,6 @@ by Permuting Pixel Seeds Between Frames](https://hal.archives-ouvertes.fr/hal-02
 ### Denoising
 * [Spatiotemporal Variance-Guided Filtering: Real-Time Reconstruction for Path-Traced Global Illumination ](https://research.nvidia.com/publication/2017-07_Spatiotemporal-Variance-Guided-Filtering%3A)
 * [Gradient Estimation for Real-Time Adaptive Temporal Filtering](https://cg.ivd.kit.edu/publications/2018/adaptive_temporal_filtering/adaptive_temporal_filtering.pdf)
+
+### Intersections and Efficiency
+* [A Fast and Robust Method for Avoiding Self-Intersection](https://link.springer.com/chapter/10.1007/978-1-4842-4427-2_6)
