@@ -12,6 +12,7 @@ On this page you can find some resources that might be useful for developers.
 * [Unreal Engine RDG 101: A Crash Course](https://epicgames.ent.box.com/s/ul1h44ozs0t2850ug0hrohlzm53kxwrz)
 * [Halcyon Architecture - EA SEED](https://media.contentapi.ea.com/content/dam/ea/seed/presentations/wihlidal-halcyonarchitecture.pdf)
 * [Moving to DirectX 12: Lessons Learned](https://www.gdcvault.com/play/1024656/Advanced-Graphics-Tech-Moving-to)
+* [Granite Engine for an example for automatic image layout transitions](https://github.com/Themaister/Granite)
 
 ### Real-Time Ray Tracing
 * [Real-Time Ray Tracing](https://www.realtimerendering.com/Real-Time_Rendering_4th-Real-Time_Ray_Tracing.pdf)
@@ -31,6 +32,8 @@ by Permuting Pixel Seeds Between Frames](https://hal.archives-ouvertes.fr/hal-02
 ### Denoising
 * [Spatiotemporal Variance-Guided Filtering: Real-Time Reconstruction for Path-Traced Global Illumination ](https://research.nvidia.com/publication/2017-07_Spatiotemporal-Variance-Guided-Filtering%3A)
 * [Gradient Estimation for Real-Time Adaptive Temporal Filtering](https://cg.ivd.kit.edu/publications/2018/adaptive_temporal_filtering/adaptive_temporal_filtering.pdf)
+* [Blockwise Multi-Order Feature Regression for Real-Time Path Tracing
+Reconstruction](https://webpages.tuni.fi/foi/papers/Koskela-TOG-2019-Blockwise_Multi_Order_Feature_Regression_for_Real_Time_Path_Tracing_Reconstruction.pdf)
 
 ### Intersections and Efficiency
 * [A Fast and Robust Method for Avoiding Self-Intersection](https://link.springer.com/chapter/10.1007/978-1-4842-4427-2_6)
